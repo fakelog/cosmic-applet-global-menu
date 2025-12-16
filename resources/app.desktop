@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Cosmic Applet Global Menu
+Comment=An applet for the COSMIC™ desktop
+Type=Application
+Icon=com.github.fakelog.CosmicAppletGlobalMenu
+Exec=cosmic-applet-global-menu %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto
+MimeType=
